@@ -103,4 +103,4 @@ Detailed documentation is available in the `docs/` directory:
 
 ## 📄 License
 
-Private portfolio codebase. All rights reserved by **Habtamu Befekadu**.
+Private portfolio. All rights reserved by **Habtamu Befekadu**.
